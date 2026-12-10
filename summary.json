@@ -1,12 +1,13 @@
 {
   "schema_version": "1",
-  "run_date": "2026-12-09",
-  "run_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947",
+  "run_date": "2026-12-10",
+  "run_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854",
   "versions": {
     "ts": "0.11.5",
     "py": "0.8.1",
     "rs": "0.6.0",
-    "go": "v0.0.0-20260824201422-013db8164143"
+    "go": "v0.0.0-20260824201422-013db8164143",
+    "java": "0.1.1"
   },
   "totals": {
     "total": 99,
@@ -20,109 +21,109 @@
       "sdk_version": "0.8.1",
       "status": "passing",
       "duration_s": 33,
-      "stderr_tail": "                             transport 'streamable-http' on                     \n                             http://127.0.0.1:5001/mcp                          \nINFO:     Started server process [2636]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:5001 (Press CTRL+C to quit)\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [2636]",
+      "stderr_tail": "                             transport 'streamable-http' on                     \n                             http://127.0.0.1:5001/mcp                          \nINFO:     Started server process [2483]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:5001 (Press CTRL+C to quit)\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [2483]",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114645067"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387827"
     },
     {
       "repo": "example-ai-image-pipeline-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 3,
+      "duration_s": 2,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114644960"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387457"
     },
     {
       "repo": "example-async-http-api-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 23,
+      "duration_s": 26,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636153"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967377723"
     },
     {
       "repo": "example-async-http-api-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 16,
+      "duration_s": 17,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633756"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375557"
     },
     {
       "repo": "example-async-http-api-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 13,
+      "duration_s": 9,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633682"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375562"
     },
     {
       "repo": "example-async-rpc-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 11,
+      "duration_s": 14,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114640283"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967382739"
     },
     {
       "repo": "example-async-rpc-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 19,
+      "duration_s": 18,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638448"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967380399"
     },
     {
       "repo": "example-async-rpc-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 16,
+      "duration_s": 14,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638498"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967380350"
     },
     {
       "repo": "example-async-tools-mcp-server-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 34,
-      "stderr_tail": "                             transport 'streamable-http' on                     \n                             http://127.0.0.1:5001/mcp                          \nINFO:     Started server process [2666]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:5001 (Press CTRL+C to quit)\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [2666]",
+      "duration_s": 36,
+      "stderr_tail": "                             transport 'streamable-http' on                     \n                             http://127.0.0.1:5001/mcp                          \nINFO:     Started server process [2766]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:5001 (Press CTRL+C to quit)\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [2766]",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114645015"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387440"
     },
     {
       "repo": "example-aws-lambda-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 7,
+      "duration_s": 6,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642244"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967384779"
     },
     {
       "repo": "example-batch-processor-ts",
@@ -133,18 +134,18 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633436"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375477"
     },
     {
       "repo": "example-bluesky-scraper-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 6,
+      "duration_s": 9,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114648477"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967391880"
     },
     {
       "repo": "example-browser-worker-ts",
@@ -155,29 +156,29 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114647220"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967390073"
     },
     {
       "repo": "example-chess-hero-gcp-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 11,
+      "duration_s": 9,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114646491"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967390052"
     },
     {
       "repo": "example-countdown-cloudflare-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 13,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114646369"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967389912"
     },
     {
       "repo": "example-countdown-gcp-ts",
@@ -188,40 +189,40 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114646480"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967390021"
     },
     {
       "repo": "example-countdown-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 19,
+      "duration_s": 16,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638662"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967380520"
     },
     {
       "repo": "example-countdown-java",
       "sdk": "java",
-      "sdk_version": "",
+      "sdk_version": "0.1.1",
       "status": "passing",
-      "duration_s": 39,
-      "stderr_tail": "Dec 09, 2026 7:09:01 AM io.resonatehq.resonate.Effects lambda$createPromise$0\nINFO: promise_create_response promise_id=countdown-60292425664.4 invocation=rpc state=resolved\nDec 09, 2026 7:09:01 AM io.resonatehq.resonate.Effects createPromise\nINFO: promise_create_request promise_id=countdown-60292425664.5 invocation=run\nDec 09, 2026 7:09:01 AM io.resonatehq.resonate.Effects lambda$createPromise$0\nINFO: promise_create_response promise_id=countdown-60292425664.5 invocation=run state=pending\nDec 09, 2026 7:09:01 AM io.resonatehq.resonate.Effects settlePromise\nINFO: promise_settle_request promise_id=countdown-60292425664.5 state=resolved\nDec 09, 2026 7:09:01 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=countdown-60292425664.5 state=resolved",
+      "duration_s": 38,
+      "stderr_tail": "Dec 10, 2026 7:09:06 AM io.resonatehq.resonate.Effects lambda$createPromise$0\nINFO: promise_create_response promise_id=countdown-117506731011.4 invocation=rpc state=resolved\nDec 10, 2026 7:09:06 AM io.resonatehq.resonate.Effects createPromise\nINFO: promise_create_request promise_id=countdown-117506731011.5 invocation=run\nDec 10, 2026 7:09:06 AM io.resonatehq.resonate.Effects lambda$createPromise$0\nINFO: promise_create_response promise_id=countdown-117506731011.5 invocation=run state=pending\nDec 10, 2026 7:09:06 AM io.resonatehq.resonate.Effects settlePromise\nINFO: promise_settle_request promise_id=countdown-117506731011.5 state=resolved\nDec 10, 2026 7:09:06 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=countdown-117506731011.5 state=resolved",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114649409"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967392254"
     },
     {
       "repo": "example-countdown-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 19,
+      "duration_s": 20,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114644734"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387228"
     },
     {
       "repo": "example-countdown-ts",
@@ -232,7 +233,7 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114644775"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387365"
     },
     {
       "repo": "example-dao-proposal-scorer-ts",
@@ -243,29 +244,29 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114647134"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967390165"
     },
     {
       "repo": "example-deep-research-outreach-agent-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 5,
+      "duration_s": 6,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/\n148114650819"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/\n148967393973"
     },
     {
       "repo": "example-distributed-calculator-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 12,
+      "duration_s": 15,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114648664"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967391975"
     },
     {
       "repo": "example-distributed-mutex-ts",
@@ -276,7 +277,7 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633617"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375472"
     },
     {
       "repo": "example-durable-chatbot-ts",
@@ -284,10 +285,10 @@
       "sdk_version": "0.11.5",
       "status": "passing",
       "duration_s": 5,
-      "stderr_tail": "{\"timestamp\":\"2026-12-09T07:07:37.431Z\",\"level\":\"warn\",\"msg\":\"Function 'callClaude' failed with 'Error: LLM API connection timeout (simulated)' (retrying in 2 secs)\",\"component\":\"runtime\",\"func\":\"callClaude\",\"attempt\":1,\"retryIn\":2000}",
+      "stderr_tail": "{\"timestamp\":\"2026-12-10T07:07:35.791Z\",\"level\":\"warn\",\"msg\":\"Function 'callClaude' failed with 'Error: LLM API connection timeout (simulated)' (retrying in 2 secs)\",\"component\":\"runtime\",\"func\":\"callClaude\",\"attempt\":1,\"retryIn\":2000}",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642546"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385028"
     },
     {
       "repo": "example-durable-entity-ts",
@@ -298,40 +299,40 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633618"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375517"
     },
     {
       "repo": "example-durable-sleep-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 17,
+      "duration_s": 15,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638989"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967380750"
     },
     {
       "repo": "example-durable-sleep-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 15,
+      "duration_s": 13,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636338"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967377898"
     },
     {
       "repo": "example-durable-sleep-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 54,
+      "duration_s": 75,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636404"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967378092"
     },
     {
       "repo": "example-durable-sleep-ts",
@@ -342,7 +343,7 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636344"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967377899"
     },
     {
       "repo": "example-encryption-ts",
@@ -353,18 +354,18 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633612"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375447"
     },
     {
       "repo": "example-event-sourcing-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 2,
+      "duration_s": 1,
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633715"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375548"
     },
     {
       "repo": "example-express-integration-ts",
@@ -375,7 +376,7 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633610"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375422"
     },
     {
       "repo": "example-fan-out-fan-in-async-ts",
@@ -386,51 +387,51 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633556"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375511"
     },
     {
       "repo": "example-fan-out-fan-in-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 15,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638704"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967380528"
     },
     {
       "repo": "example-fan-out-fan-in-java",
       "sdk": "java",
-      "sdk_version": "",
+      "sdk_version": "0.1.1",
       "status": "passing",
-      "duration_s": 33,
-      "stderr_tail": "Dec 09, 2026 7:08:51 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=fanout-47857040893.2 state=resolved\nDec 09, 2026 7:08:51 AM io.resonatehq.resonate.Effects lambda$createPromise$0\nINFO: promise_create_response promise_id=fanout-47857040893.4 invocation=run state=pending\nDec 09, 2026 7:08:51 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=fanout-47857040893.3 state=resolved\nDec 09, 2026 7:08:51 AM io.resonatehq.resonate.Effects settlePromise\nINFO: promise_settle_request promise_id=fanout-47857040893.4 state=resolved\nDec 09, 2026 7:08:51 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=fanout-47857040893.4 state=resolved",
+      "duration_s": 58,
+      "stderr_tail": "Dec 10, 2026 7:09:25 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=fanout-141663218812.2 state=resolved\nDec 10, 2026 7:09:25 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=fanout-141663218812.3 state=resolved\nDec 10, 2026 7:09:25 AM io.resonatehq.resonate.Effects lambda$createPromise$0\nINFO: promise_create_response promise_id=fanout-141663218812.4 invocation=run state=pending\nDec 10, 2026 7:09:25 AM io.resonatehq.resonate.Effects settlePromise\nINFO: promise_settle_request promise_id=fanout-141663218812.4 state=resolved\nDec 10, 2026 7:09:25 AM io.resonatehq.resonate.Effects lambda$settlePromise$1\nINFO: promise_settle_response promise_id=fanout-141663218812.4 state=resolved",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114649388"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967392264"
     },
     {
       "repo": "example-fan-out-fan-in-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 12,
+      "duration_s": 11,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638315"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967379998"
     },
     {
       "repo": "example-fan-out-fan-in-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 55,
+      "duration_s": 44,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636577"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967378047"
     },
     {
       "repo": "example-fan-out-fan-in-ts",
@@ -441,7 +442,7 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633545"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375542"
     },
     {
       "repo": "example-food-delivery-ts",
@@ -452,18 +453,18 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633527"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375462"
     },
     {
       "repo": "example-hackernews-research-agent-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 18,
+      "duration_s": 20,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642757"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385258"
     },
     {
       "repo": "example-hackernews-research-agent-ts",
@@ -474,7 +475,7 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642451"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385041"
     },
     {
       "repo": "example-hello-world-go",
@@ -485,128 +486,128 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638582"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967380334"
     },
     {
       "repo": "example-hello-world-java",
       "sdk": "java",
-      "sdk_version": "",
+      "sdk_version": "0.1.1",
       "status": "passing",
-      "duration_s": 45,
+      "duration_s": 48,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114649042"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967392088"
     },
     {
       "repo": "example-hello-world-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 13,
+      "duration_s": 16,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633671"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375527"
     },
     {
       "repo": "example-hello-world-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 71,
+      "duration_s": 81,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636145"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967377783"
     },
     {
       "repo": "example-hello-world-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 5,
+      "duration_s": 4,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633503"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375470"
     },
     {
       "repo": "example-human-in-the-loop-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 13,
+      "duration_s": 18,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114640428"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967382869"
     },
     {
       "repo": "example-human-in-the-loop-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 17,
+      "duration_s": 18,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633708"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375515"
     },
     {
       "repo": "example-human-in-the-loop-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 22,
+      "duration_s": 17,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636498"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967378839"
     },
     {
       "repo": "example-human-in-the-loop-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 10,
+      "duration_s": 11,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636430"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967378211"
     },
     {
       "repo": "example-infinite-workflow-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 24,
+      "duration_s": 21,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114640941"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967382891"
     },
     {
       "repo": "example-infinite-workflow-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 9,
+      "duration_s": 8,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114644462"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387273"
     },
     {
       "repo": "example-kafka-worker-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 33,
+      "duration_s": 92,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114641067"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967383644"
     },
     {
       "repo": "example-kafka-worker-rs",
@@ -617,62 +618,62 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114641049"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967383466"
     },
     {
       "repo": "example-kafka-worker-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 15,
+      "duration_s": 37,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114641071"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967383225"
     },
     {
       "repo": "example-lambda-workers-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 3,
+      "duration_s": 5,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642234"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967384834"
     },
     {
       "repo": "example-load-balancing-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 13,
+      "duration_s": 12,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114641023"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967383030"
     },
     {
       "repo": "example-load-balancing-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 15,
+      "duration_s": 16,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633696"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375672"
     },
     {
       "repo": "example-load-balancing-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 12,
+      "duration_s": 14,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633674"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375530"
     },
     {
       "repo": "example-load-balancing-ts",
@@ -683,73 +684,73 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633863"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375439"
     },
     {
       "repo": "example-mcp-tools-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 19,
+      "duration_s": 12,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114648703"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967392079"
     },
     {
       "repo": "example-mcp-tools-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 17,
       "stderr_tail": "Resonate Weather MCP Server running on stdio",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114645147"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967387894"
     },
     {
       "repo": "example-money-transfer-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 11,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114640424"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967382848"
     },
     {
       "repo": "example-money-transfer-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 15,
+      "duration_s": 11,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633562"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375493"
     },
     {
       "repo": "example-money-transfer-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 64,
-      "stderr_tail": "\u001b[1m\u001b[92m    Finished\u001b[0m `release` profile [optimized] target(s) in 0.07s\n\u001b[1m\u001b[92m     Running\u001b[0m `target/release/money-transfer`",
+      "duration_s": 90,
+      "stderr_tail": "\u001b[1m\u001b[92m    Finished\u001b[0m `release` profile [optimized] target(s) in 0.09s\n\u001b[1m\u001b[92m     Running\u001b[0m `target/release/money-transfer`",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633509"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375521"
     },
     {
       "repo": "example-multi-agent-orchestration-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 17,
+      "duration_s": 16,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642959"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385128"
     },
     {
       "repo": "example-multi-agent-orchestration-ts",
@@ -760,18 +761,18 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114643027"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385322"
     },
     {
       "repo": "example-nextjs-ecommerce-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 4,
+      "duration_s": 3,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114647178"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967389999"
     },
     {
       "repo": "example-nextjs-integration-ts",
@@ -782,62 +783,62 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114646773"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967389995"
     },
     {
       "repo": "example-node-drain-orchestrator-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 36,
+      "duration_s": 57,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/\n148114651110"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/\n148967394068"
     },
     {
       "repo": "example-node-drain-orchestrator-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 8,
+      "duration_s": 6,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114647222"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967390108"
     },
     {
       "repo": "example-openai-deep-research-agent-cloudflare-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 15,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114646704"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967389969"
     },
     {
       "repo": "example-openai-deep-research-agent-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 18,
+      "duration_s": 17,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114643012"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385701"
     },
     {
       "repo": "example-openai-deep-research-agent-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 22,
-      "stderr_tail": "\u001b[1m\u001b[92m    Finished\u001b[0m `release` profile [optimized] target(s) in 0.06s\n\u001b[1m\u001b[92m     Running\u001b[0m `target/release/research ci-001 'distributed systems' 1`",
+      "duration_s": 10,
+      "stderr_tail": "\u001b[1m\u001b[92m    Finished\u001b[0m `release` profile [optimized] target(s) in 0.09s\n\u001b[1m\u001b[92m     Running\u001b[0m `target/release/research ci-001 'distributed systems' 1`",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114644376"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967386856"
     },
     {
       "repo": "example-openai-deep-research-agent-ts",
@@ -848,51 +849,51 @@
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114644366"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967386802"
     },
     {
       "repo": "example-priority-queue-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 6,
+      "duration_s": 2,
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633824"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375489"
     },
     {
       "repo": "example-quickstart-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 20,
+      "duration_s": 22,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638949"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967381204"
     },
     {
       "repo": "example-quickstart-java",
       "sdk": "java",
-      "sdk_version": "",
+      "sdk_version": "0.1.1",
       "status": "passing",
-      "duration_s": 39,
+      "duration_s": 42,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114649193"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967392145"
     },
     {
       "repo": "example-quickstart-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 20,
+      "duration_s": 21,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636012"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967377778"
     },
     {
       "repo": "example-quickstart-ts",
@@ -903,7 +904,7 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633586"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375549"
     },
     {
       "repo": "example-rate-limiter-ts",
@@ -914,40 +915,40 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633570"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375474"
     },
     {
       "repo": "example-recursive-factorial-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 17,
+      "duration_s": 16,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638837"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967379519"
     },
     {
       "repo": "example-recursive-factorial-java",
       "sdk": "java",
-      "sdk_version": "",
+      "sdk_version": "0.1.1",
       "status": "passing",
-      "duration_s": 54,
+      "duration_s": 56,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/\n148114649558"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/\n148967393145"
     },
     {
       "repo": "example-recursive-factorial-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 11,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633646"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375551"
     },
     {
       "repo": "example-recursive-factorial-rs",
@@ -958,18 +959,18 @@
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633651"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375466"
     },
     {
       "repo": "example-recursive-factorial-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 11,
+      "duration_s": 10,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633725"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375482"
     },
     {
       "repo": "example-saga-booking-ts",
@@ -980,51 +981,51 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633580"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375400"
     },
     {
       "repo": "example-schedule-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 47,
+      "duration_s": 40,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114636189"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967377838"
     },
     {
       "repo": "example-schedule-reminder-agent-py",
       "sdk": "py",
       "sdk_version": "0.8.1",
       "status": "passing",
-      "duration_s": 29,
+      "duration_s": 26,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114643029"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967385529"
     },
     {
       "repo": "example-schedule-rs",
       "sdk": "rs",
       "sdk_version": "0.6.0",
       "status": "passing",
-      "duration_s": 3,
+      "duration_s": 16,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114638200"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967379909"
     },
     {
       "repo": "example-schedule-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 58,
+      "duration_s": 46,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633742"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375485"
     },
     {
       "repo": "example-state-machine-ts",
@@ -1035,51 +1036,51 @@
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633576"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375406"
     },
     {
       "repo": "example-subscription-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 14,
+      "duration_s": 12,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114640608"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967382774"
     },
     {
       "repo": "example-tigerbeetle-account-creation-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 13,
+      "duration_s": 15,
       "stderr_tail": "",
       "server_version": "v0.9.8",
       "server_kind": "rust",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114642076"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967384684"
     },
     {
       "repo": "example-token-auth-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 7,
+      "duration_s": 5,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114647348"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967390122"
     },
     {
       "repo": "example-webhook-handler-go",
       "sdk": "go",
       "sdk_version": "v0.0.0-20260824201422-013db8164143",
       "status": "passing",
-      "duration_s": 15,
+      "duration_s": 13,
       "stderr_tail": "",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114640600"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967382981"
     },
     {
       "repo": "example-webhook-handler-py",
@@ -1090,18 +1091,18 @@
       "stderr_tail": "SSE connection failed, retrying (backoff=1.0s): Cannot connect to host localhost:8001 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('::1', 8001, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 8001)]\nHTTP send failed, retrying (backoff=1.0s): Cannot connect to host localhost:8001 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('::1', 8001, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 8001)]\nSSE connection failed, retrying (backoff=2.0s): Cannot connect to host localhost:8001 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('127.0.0.1', 8001), [Errno 111] Connect call failed ('::1', 8001, 0, 0)]\nHTTP send failed, retrying (backoff=1.0s): Cannot connect to host localhost:8001 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('127.0.0.1', 8001), [Errno 111] Connect call failed ('::1', 8001, 0, 0)]\nHTTP send failed, retrying (backoff=2.0s): Cannot connect to host localhost:8001 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('::1', 8001, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 8001)]",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633439"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375434"
     },
     {
       "repo": "example-webhook-handler-ts",
       "sdk": "ts",
       "sdk_version": "0.11.5",
       "status": "passing",
-      "duration_s": 2,
+      "duration_s": 3,
       "stderr_tail": "$ bun run src/index.ts",
       "server_version": "",
       "server_kind": "",
-      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48249008947/job/148114633474"
+      "job_url": "https://github.com/resonatehq/examples-ci/actions/runs/48492703854/job/148967375398"
     }
   ]
 }
